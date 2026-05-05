@@ -1,0 +1,59 @@
+/* style.css - Minimalista ao extremo */
+body {
+    font-family: sans-serif;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    color: #333;
+}
+
+/* Menu de navegação direto */
+nav {
+    padding: 10px 0;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #ccc;
+}
+
+nav a {
+    margin-right: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #0066cc;
+}
+
+/* Formulários e caixas de busca básicos */
+form, .search-container, .item-card {
+    background: #fdfdfd;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+}
+
+/* Inputs empilhados */
+input {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    margin: 10px 0;
+    box-sizing: border-box;
+}
+
+/* Botões simples com cores sólidas */
+button {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border: none;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-save { background-color: #228b22; }   /* Verde */
+.btn-search { background-color: #0066cc; } /* Azul */
+.btn-delete { background-color: #cc0000; } /* Vermelho */
+
+/* Destaque para o card de usuário */
+.item-card {
+    border-left: 4px solid #0066cc;
+}
